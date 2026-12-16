@@ -11,6 +11,10 @@ title: "Bio"
 
 {{<timeline file="work-experience" >}}
 
+### Entrepreneur/Advisor
+
+{{<timeline file="entrepreneur" >}}
+
 ### Research Visits
 
 {{<timeline file="research-visits" >}}
