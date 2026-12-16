@@ -12,10 +12,14 @@
       "Executive Director"
     ]
   },
-  {
+ {
     "title": "San Diego Supercomputer Center (SDSC) at UC San Diego",
     "description": "since 2023",
     "links": [
+      {
+        "url": "https://sciencegateways.org/",
+        "text": "NSF Center of Excellence for Science Gateways"
+      },
       {
         "url": "https://www.sdsc.edu/",
         "text": "San Diego Supercomputer Center"
