@@ -11,7 +11,7 @@ title: "Bio"
 
 {{<timeline file="work-experience" >}}
 
-### Entrepreneur/Advisor
+### Entrepreneurial and Advisory Experience
 
 {{<timeline file="entrepreneur" >}}
 
@@ -19,7 +19,7 @@ title: "Bio"
 
 {{<timeline file="research-visits" >}}
 
-### Additional Occupation
+### Additional Professional Experience
 
 |  | 
 | -------- | ------- |
