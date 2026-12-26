@@ -2,36 +2,31 @@
     {
         "year": "Accepted",
         "publications": [
-                       {
-                "authors": "Jeanette Sperhac, Sandra Gesing, Robert Quick, Joe Stubbs, Christian Garcia, Chi-kwan Chan, Ewa Deelman, Amy Connolly, Huanmei Wu, Sean Cleveland, Roderick Tabalba",
-                "link": "Considering Workforce Development for AI in Scientific Research",
-                "title": "Proceedings of Practice and Experience in Advanced Research Computing (PEARC'26)",
+            {
+                "authors": "Wilmer Contreras-Sepúlveda, Nelson Alexander Pérez-García, Luis Arturo Tapia-Alarcón, Braulio Misael Villegas-Martínez, Sandra Gesing, George K. Thiruvathukal, J. Jesús Escobedo-Alatorre, José Javier Sánchez-Mondragón",
+                "link": "QinterpreterDesigner: A Visual-Interactive Composer for Quantum Circuit Design",
+                "title": "16th International Conference on Parallel Processing & Applied Mathematics (PPAM 2026), Poznań, Poland, August 30–September 2, 2026; preprint, December 2026",
+                "url": "https://www.researchgate.net/publication/419759720_QinterpreterDesigner_A_Visual-Interactive_Composer_for_Quantum_Circuit_Design",
                 "tags": [
                     "conference"
                 ]
             },
             {
-                "authors": "Jeremy Fischer, Carol Song, Nikolay Simakov, Sergiu Sanielevici, Paola Buitrago, Lisa Perez, Remy Scott, Jim Griffioen, Brett Bode, Sean Cleveland, Mahidhar Tatineni, Kenton McHenry, Mats Rynge, Daniel Howard",
-                "link": "BoF - ACCESS-ing the Future: Survival Guide for 2026 and Beyond",
-                "title": "Practice and Experience in Advanced Research Computing (PEARC)",
+                "authors": "Brandon Alcántara-Almazo, Braulio Misael Villegas-Martínez, Ricardo Rivera-Cardoso, Diana Yareli Jiménez-Núñez, Sandra Gesing, Anuj Tiwari, Aarsh Patel, Vlado Stankovski, Wilmer Contreras-Sepúlveda, Nelson Alexander Pérez-García, George Arthur Dill, Luis Arturo Tapia-Alarcón, Gilberto Sebastián Fahara-Ojeda, José Marcelo Frías-Castro, Cezary Mazurek",
+                "link": "Quantum Science Gateway: Streamlining Cross-Platform Algorithms and Protocols with QInterpreter",
+                "title": "Preprint, August 2026",
+                "url": "https://www.researchgate.net/publication/413731754_Quantum_Science_Gateway_Streamlining_Cross-Platform_Algorithms_and_Protocols_with_QInterpreter",
                 "tags": [
-                    "conference"
+                    "misc"
                 ]
             },
             {
-                "authors": "Wes Brewer, Shreyas Cholia, Olga Kuchar, Sandra Gesing, Joe Stubbs, Christine Kirkpatrick, Suren Byna, Rajesh Kalyanam",
-                "link": "Mind the gap: What are we missing in the conversations on AI Readiness?",
-                "title": "Practice and Experience in Advanced Research Computing (PEARC) Birds of a Feather (BoF)",
+                "authors": "L. A. Tapia-Alarcón, B. M. Villegas-Martínez, R. Sharma, V. Stankovski, S. Gesing, G. K. Thiruvathukal, A. M. F. de Leceta, J. J. Sánchez-Mondragón",
+                "link": "Hybrid Quantum Classification of Water Pollutants Using Waveguide Descriptors",
+                "title": "Preprint, June 2026",
+                "url": "https://www.researchgate.net/publication/408156303_Hybrid_Quantum_Classification_of_Water_Pollutants_Using_Waveguide_Descriptors",
                 "tags": [
-                    "conference"
-                ]
-            },
-            {
-                "authors": "Sandra Gesing, Steven Brandt, Sean Cleveland, Braulio Misael Villegas-Martínez, Kerk Kee, Shannon Bradley ",
-                "link": "Designing for Success, Avoiding Failure: Ten Lessons for Science Gateways",
-                "title": "18th International Workshop on Science Gateways (IWSG2026), 16-19 June 2026",
-                "tags": [
-                    "conference"
+                    "misc"
                 ]
             }
         ]
@@ -40,14 +35,76 @@
         "year": 2026,
         "publications": [
             {
-                "authors": "Wilmer Contreras-Sepúlveda, Luis Arturo Tapia-Alarcón, Nelson Alexander Pérez-García, Braulio Misael Villegas-Martínez, Sandra Gesing, George K. Thiruvathukal, J. Jesús Escobedo-Alatorre, José Javier Sánchez-Mondragón",
-                "link": "QinterpreterDesigner: A Visual-Interactive Composer for Quantum Circuit Design",
-                "title": "16th International Conference on Parallel Processing & Applied Mathematics (PPAM 2026), Poznań, Poland, August 30–September 2, 2026",
-                "url": "https://www.ppam.edu.pl/program",
-        "tags": [
-            "conference"
-        ]
-    },
+                "authors": "Jeanette Sperhac, David Benham, Ilya Shunko, Jesse Woo, Sandra Gesing",
+                "link": "Building a Portal for the NAIRR Pilot Project",
+                "title": "Proceedings of the Gateways in the Age of AI (GATEWAYS '26), Washington, DC, USA, September 2026, ACM, pp. 1–5",
+                "url": "https://doi.org/10.1145/3859208.3859210",
+                "tags": [
+                    "conference"
+                ]
+            },
+            {
+                "authors": "Rajesh Kalyanam, Wesley Brewer, Surendra Byna, Christine Kirkpatrick, Olga Kuchar, Sandra Gesing, Joe Stubbs",
+                "link": "Birds of a Feather (BoF) Report: Mind the gap: What are we missing in conversations on AI Readiness",
+                "title": "PEARC'26 Birds of a Feather report, Zenodo, October 2026",
+                "url": "https://doi.org/10.5281/zenodo.23189022",
+                "tags": [
+                    "white-paper"
+                ]
+            },
+            {
+                "authors": "Jeanette Sperhac, Sandra Gesing, Robert Quick, Joe Stubbs, Christian Garcia, Chi-kwan Chan, Ewa Deelman, Amy Connolly, Huanmei Wu, Sean Cleveland, Roderick Tabalba",
+                "link": "Considering Workforce Development for AI in Scientific Research",
+                "title": "Proceedings of the Practice and Experience in Advanced Research Computing 2026: Resilient Roots + Empowered Communities (PEARC'26), Minneapolis, MN, USA, July 2026, pp. 1–8",
+                "url": "https://doi.org/10.1145/3785462.3815799",
+                "tags": [
+                    "conference"
+                ]
+            },
+            {
+                "authors": "Jeremy Fischer, Carol Song, Nikolay Simakov, Sergiu Sanielevici, Paola Buitrago, Lisa Perez, Remy Scott, Jim Griffioen, Brett Bode, Sean Cleveland, Mahidhar Tatineni, Kenton McHenry, Mats Rynge, Daniel Howard",
+                "link": "BoF - ACCESS-ing the Future: Survival Guide for 2026 and Beyond",
+                "title": "Practice and Experience in Advanced Research Computing (PEARC'26), Birds of a Feather (BoF), Minneapolis, MN, USA, July 2026",
+                "url": "https://access-ci.org/access-at-pearc26/",
+                "tags": [
+                    "conference"
+                ]
+            },
+            {
+                "authors": "Wes Brewer, Shreyas Cholia, Olga Kuchar, Sandra Gesing, Joe Stubbs, Christine Kirkpatrick, Suren Byna, Rajesh Kalyanam",
+                "link": "Mind the gap: What are we missing in the conversations on AI Readiness?",
+                "title": "Practice and Experience in Advanced Research Computing (PEARC'26), Birds of a Feather (BoF), Minneapolis, MN, USA, July 2026",
+                "tags": [
+                    "conference"
+                ]
+            },
+            {
+                "authors": "Sandra Gesing, Steven Brandt, Sean Cleveland, Braulio Misael Villegas-Martínez, Kerk Kee, Shannon Bradley",
+                "link": "Designing for Success, Avoiding Failure: Ten Lessons for Science Gateways",
+                "title": "18th International Workshop on Science Gateways (IWSG2026), Catania, Italy, June 2026",
+                "url": "https://doi.org/10.5281/zenodo.22107410",
+                "tags": [
+                    "conference"
+                ]
+            },
+            {
+                "authors": "D. Y. Jimenez-Nuñez, B. M. Villegas-Martinez, S. Gesing, G. E. Rojo-Velazquez, J. Licea-Rodriguez, O. Palillero-Sandoval, R. A. Beltran-Vargas, J. A. Marban-Salgado, J. A. Sandoval-Espino, J. J. Escobedo-Alatorre",
+                "link": "Quantum Science Gateways",
+                "title": "Quantum 2.0 Conference and Exhibition, Glasgow, UK, June 2026, Technical Digest Series, Optica Publishing Group, paper QTu3A.61",
+                "url": "https://doi.org/10.1364/QUANTUM.2026.QTu3A.61",
+                "tags": [
+                    "conference"
+                ]
+            },
+            {
+                "authors": "Daniel S. Katz, Samantha Ahern, Michelle Barker, Ian Cosden, Stephen Druskat, Anshu Dubey, Yael Elmatad, Cunliang Geng, Sandra Gesing, Carole Goble, Robert Haines, Kim Hartley, James Hetherington, Toby Hodges, Richard Littauer, Christina Maimone, Vani Mandava, Elle O'Brien, Adrian Price-Whelan, Karthik Ram, Joseph Shingleton, Sue Smith, Nathan TeBlunthius, Anelda Van der Walt, Ben van Werkhove, Kirstie Whitaker, Sherry Wu",
+                "link": "Research Software in an Age of AI-Assisted Development: Reflections from Edinburgh",
+                "title": "Workshop report, Zenodo, May 2026",
+                "url": "https://doi.org/10.5281/zenodo.20321134",
+                "tags": [
+                    "white-paper"
+                ]
+            },
             {
                 "authors": "Michelle Barker, Daniel S. Katz, Kim Hartley, Samantha Ahern, Neil Chue Hong, Ian Cosden, Ryan Daniels, Stephan Druskat, Anshu Dubey, Yael Elmatad, Cunliang Geng, Sandra Gesing, Robert Haines, James Hetherington, Toby Hodges, James Howison, Kamilla Kopec-Harding, Richard Littauer, Christina Maimone, Vani Mandava, Rohan Marwaha, Elle O'Brien, Adrian Price-Whelan, Karthik Ram, Joseph Shingleton, Sue Smith, Nathan TeBlunthuis, Anelda van der Walt, Steve Van Tuyl, Ben van Werkhoven, Kirstie Whitaker, Greg Wilson, Sherry Wu, Yo Yehudi",
                 "link": "Research Software Engineering in the Age of Generative AI: Building a Community Vision",
@@ -57,7 +114,6 @@
                     "white-paper"
                 ]
             }
-
         ]
     },
     {
