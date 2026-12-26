@@ -1,5 +1,49 @@
 [
     {
+        "title": "Lowering the Barriers for Science: Lessons from the NAIRR Pilot Portal",
+        "description": "TPC Webinar, virtual, December 2026",
+        "links": [
+            {
+                "text": "TPC",
+                "url": "https://tpc26.org/what-is-tpc/"
+            }
+        ]
+    },
+    {
+        "title": "Generative AI in the RSE Workplace: Opportunities, Responsibilities, and the Road Ahead",
+        "description": "BoF: AI-Assisted Engineering in HPC, SC26, Chicago, USA, November 18, 2026",
+        "links": [
+            {
+                "text": "AI-Assisted Engineering in HPC",
+                "url": "https://sc26.conference-program.com/presentation/?id=bof256&sess=sess429"
+            }
+        ]
+    },
+    {
+        "title": "Beyond AI-Generated Code: Rethinking Responsibility and Sustainability in Research Software",
+        "description": "Invited talk, Centre for Doctoral Training in Collaborative Computational Modelling at the Interface (CCMI), Responsible Research and Sustainability Learning Week, University College London (UCL), UK, November 4, 2026",
+        "links": [
+            {
+                "text": "Collaborative Computational Modelling at the Interface (CCMI)",
+                "url": "https://ccmi-cdt.org/index.html"
+            }
+        ]
+    },
+    {
+        "title": "RSEs in the Age of AI: New Roles, New Responsibilities, New Transformations",
+        "description": "Invited keynote, GI Research Software Engineering Special Interest Group Annual Meeting, Berlin, Germany, October 12, 2026",
+        "links": [
+            {
+                "text": "GI RSE Annual Meeting 2026 (in German)",
+                "url": "https://fg-rse.gi.de/veranstaltung/fachgruppentreffen-2026"
+            },
+            {
+                "text": "RSEs im Zeitalter der KI: Neue Rollen, neue Verantwortung, neuer Wandel (Presentation Slides)",
+                "url": "https://fg-rse.gi.de/fileadmin/FG/RSE/SandraRSEandAIGIFachgruppe2026.pdf"
+            }
+        ]
+    },
+    {
         "title": "AI Can Write the Code. Now What? Rethinking RSE Education",
         "description": "IEEE HPEC 2026, virtual, September 2026",
         "links": [
